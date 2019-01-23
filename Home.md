@@ -8,7 +8,7 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
 
 ## Day One Morning - *FRIDAY 1/25*
-  * [Initial Vagrant Setup](Initial-Vagrant-Setup) *MHB Note: investigating the potential to use california docker...
+  * [Initial Vagrant Setup](Initial-Vagrant-Setup) *MHB Note: investigating the potential to use californica docker...
   * [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
   * [Run Test Suite](Run-Test-Suite)
 
