@@ -18,9 +18,9 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * [Add metadata field part 3](Add-Metadata-to-search-results-and-facets)
 
 ## Day Two Morning *FRIDAY 2/1*
+  * Collection Spike
   * Importer workflow
-  * PID & URI Spike
 
 ## Day Two Afternoon *FRIDAY 2/1*
-  * Collection Spike
+  * PID & URI Spike
   * Q&A & Wrap Up
