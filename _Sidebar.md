@@ -2,7 +2,6 @@
 ====
 LESSONS
 ----
-1. [RailsBridge Intro To Rails](http://docs.railsbridge.org/intro-to-rails/)
 1. [Initial Vagrant Setup](Initial-Vagrant-Setup)
 1. [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
 1. [Run Test Suite](Run-Test-Suite)
