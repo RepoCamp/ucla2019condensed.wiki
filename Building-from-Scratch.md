@@ -43,20 +43,21 @@ This guide walks you through the steps to set up a template-generated instance o
 
         config.active_job.queue_adapter = :inline
     ```
-1. Point your solr config at the local (already downloaded) Solr instance in `/var/tmp` by adding these lines to the top of  `hyrax-demo/.solr_wrapper`:
+1. *Solrwrapper not used with UCLA docker* ~Point your solr config at the local (already downloaded) Solr instance in `/var/tmp` by adding these lines to the top of  `hyrax-demo/.solr_wrapper`:~
     ```yaml
     version: 6.6.0
     download_dir: /var/tmp
     ```
-1. Point your fedora config at the local (already downloaded) Fedora instance in `/var/tmp` by adding these lines to the end of `hyrax-demo/.fcrepo_wrapper`:
+1. *FCRepowrapper not used with UCLA docker* ~Point your fedora config at the local (already downloaded) Fedora instance in `/var/tmp` by adding these lines to the end of `hyrax-demo/.fcrepo_wrapper`:~
     ```yaml
     version: 4.7.5
     download_dir: /var/tmp
     ```
-1. Start Solr, Fedora, and Web servers in a new terminal window.  You'll want to leave these running in a separate window while you use your first terminal session for command-line exercises in the tutorials.
+1. Start Solr, Fedora, and Web servers in a new terminal window.  ~You'll want to leave these running in a separate window while you use your first terminal session for command-line exercises in the tutorials.~
     ```shell
+    
     # after you open a new terminal window
-    vagrant ssh
+    docker compose up
     ```
     then, in the new terminal session after you ssh
     ```shell
