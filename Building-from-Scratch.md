@@ -34,7 +34,7 @@ This guide walks you through the steps to set up a template-generated instance o
     >1. `rails db:migrate`
 1. Change directory to the root of the newly generated application
     ```shell
-    cd hyrax-demo
+    cd hyrax_demo
     ```
 1. For the tutorials, set background jobs to run inline by editing `config/application.rb` around line 11
     ```ruby
@@ -61,12 +61,12 @@ This guide walks you through the steps to set up a template-generated instance o
     ```
     then, in the new terminal session after you ssh
     ```shell
-    cd /vagrant/hyrax-demo
+    cd /vagrant/hyrax_demo
     bundle exec rails hydra:server
     ```
     >NOTE: alternatively you can start services individually and send them to the background:
     >```
-    >cd /vagrant/hyrax-demo
+    >cd /vagrant/hyrax_demo
     >solr_wrapper &
     >fcrepo_wrapper &
     >rails server &
