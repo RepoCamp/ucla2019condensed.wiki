@@ -28,7 +28,7 @@ This guide walks you through the steps to set up a template-generated instance o
     >NOTE: using the template file above to set up your application is equivalent to running the following individual commands
     >1. Run `rails _5.1.6_ new hyrax-demo --no-spring`
     >1. `cd hyrax-demo`
-    >1. Add `gem 'hyrax', '2.3.0'` to your Gemfile
+    >1. Add `gem 'hyrax', '2.3.3'` to your Gemfile
     >1. `bundle install`
     >1. `rails generate hyrax:install -f`
     >1. `rails db:migrate`
