@@ -9,8 +9,11 @@ We're going to try to get californica docker running and run the tutorials from 
     ```
     git clone git@github.com:UCLALibrary/californica.git
     cd californica
-    docker-compose run web bash
     mv docker* ../ && rm -r * && mv ../docker* ./
+    docker-compose run web bash
+   
+    #You should now be at a bash prompt inside your docker web container
     bundle config --global frozen 0
+    bundle config --delete frozen
     ```
 1. Follow the building from scratch info here https://github.com/RepoCamp/ucla2019/wiki/Building-from-Scratch
