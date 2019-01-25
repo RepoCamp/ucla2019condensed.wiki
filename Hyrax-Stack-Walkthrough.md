@@ -80,7 +80,7 @@ You rarely see this in the real world...
     * **User Interface:** go to http://localhost:3000/concern/images/IDENTIFIER
     * **Code:** `i = Image.find(id)`
     * **Fedora:** First find the work using the Rails console, the get a link to it using `i.uri`
-    * **Solr:** go to [http://localhost:8983/solr/#/hydra-development/query](http://localhost:8983/solr/#/hydra-development/query) enter `id:your_work_id_here` in the `q` field and click the "Execute Query" button
+    * **Solr:** go to [http://localhost:8983/solr/#/californica/query](http://localhost:8983/solr/#/californica/query) enter `id:your_work_id_here` in the `q` field and click the "Execute Query" button
 
 ## Exercises
 1. Add an optional field using the **User Interface**
