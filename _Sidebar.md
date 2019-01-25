@@ -2,7 +2,7 @@
 ====
 LESSONS
 ----
-1. [Initial Vagrant Setup](Initial-Vagrant-Setup)
+1. [Running in californica docker...](Running-in-californica-docker...)
 1. [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
 1. [Run Test Suite](Run-Test-Suite)
 1. [New Metadata Field](Add-a-metadata-field,-with-feature-and-unit-tests)
