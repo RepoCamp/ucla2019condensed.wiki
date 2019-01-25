@@ -20,6 +20,7 @@ This guide walks you through the steps to set up a template-generated instance o
     ```shell
     cd /vagrant
     ```
+1. *In Californica based docker environments* `bundle config --global frozen 0`
 1. Generate a Hyrax application using the basic application template
     ```shell
     rails _5.1.6_ new hyrax_demo -m https://raw.githubusercontent.com/samvera/hyrax/v2.3.3/template.rb --no-spring
