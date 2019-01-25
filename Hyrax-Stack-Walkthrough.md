@@ -41,9 +41,9 @@ You rarely see this in the real world...
         *you should see a message like "No results found for your search"*
     * **Code:** in a new terminal window, `rails console`, then enter `Image.count`, then `Collection.count`
         *both should return 0*
-    * **Fedora:** go to [http://localhost:8984/rest/dev](http://localhost:8984/rest/dev)
+    * **Fedora:** go to [http://localhost:8080/fcrepo/rest/dev](http://localhost:8080/fcrepo/rest/dev)
         *check the number of children - what does it look like they are?*
-    * **Solr:** go to [http://localhost:8983/solr/#/hydra-development](http://localhost:8983/solr/#/hydra-development)
+    * **Solr:** go to [http://localhost:8983/solr/#/californica](http://localhost:8983/solr/#/californica)
         *note the document counts under "Statistics" - what shows up when you [search Solr](http://localhost:8983/solr/hydra-development/select?indent=on&q=*:*&wt=json)?*
 
 1. Set up a user and create a work using the **User Interface**
