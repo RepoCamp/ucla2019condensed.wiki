@@ -69,9 +69,9 @@ You rarely see this in the real world...
         *you should see your new item listed in the results along with a facet list to the left*
     * **Code:** from the Rails console, check `Image.count`, then `Collection.count` again
         *you now have 1 work and no collections*
-    * **Fedora:** go to [http://localhost:8984/rest/dev](http://localhost:8984/rest/dev)
+    * **Fedora:** go to [http://localhost:8080/fcrepo/rest/dev](http://localhost:8080/fcrepo/rest/dev)
         *note the number of new children in this container - can you figure out what any of them are?*
-    * **Solr:** go to [http://localhost:8983/solr/#/hydra-development](http://localhost:8983/solr/#/hydra-development)
+    * **Solr:** go to [http://localhost:8983/solr/#/californica](http://localhost:8983/solr/#/californica)
         *check whether the document counts under "Statistics" has changed*
 
 1. Find a work by its identifier
