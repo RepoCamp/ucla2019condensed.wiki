@@ -1,9 +1,9 @@
 https://github.com/RepoCamp/ucla2019 includes a docker-compose setup based on the one used in Californica, with a few customizations for this workshop.
 
 1. Install docker:  
-    mac: `brew cask install docker`  
-    linux: Use [the official instructions](https://docs.docker.com/install/) to install from Docker's repository (the versions in standard repos can be fairly out of date). 
-    windows:  [...](https://docs.docker.com/docker-for-windows/install/)
+    - mac: `brew cask install docker`  
+    - linux: Use [the official instructions](https://docs.docker.com/install/) to install from Docker's repository (the versions in standard repos can be fairly out of date). 
+    - windows:  [...](https://docs.docker.com/docker-for-windows/install/)
 1. Launch docker - varies by OS - you should have a `Docker Desktop` service running in your status bar once docker is launched.
 1. Give docker more memory
     - mac: [Docker menu] >> `Preferences` >> `Advanced`, then [Docker menu] >> `Restart`
