@@ -204,7 +204,7 @@ Now `rspec spec/presenters/hyrax/image_presenter_spec.rb` should pass.
 
 
 **Note:**
-You can see [all the changes made during this exercise on the github repo](https://github.com/RepoCamp/berlin2018/compare/add_a_metadata_field...add_to_views).
+You can see [all the changes made during this exercise on the github repo](https://github.com/RepoCamp/ucla2019/compare/add_a_metadata_field...add_to_views).
 
 ### Pair exercise
 
