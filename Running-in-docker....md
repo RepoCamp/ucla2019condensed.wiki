@@ -15,3 +15,16 @@ https://github.com/RepoCamp/ucla2019 includes a docker-compose setup based on th
     docker-compose up
     ```
 1. Follow the building from scratch info here https://github.com/RepoCamp/ucla2019/wiki/Building-from-Scratch
+
+# What is where
+
+You will use different addresses to reach the same service depending on whether you are in the host system, or inside one of your containers. This information can be found in the `docker-compose.yml` file. For example:
+
+```
+  fcrepo:
+    image: nulib/fcrepo4:4.7.5
+    ports:
+      - "8984:8080"
+```
+
+creates a service called fcrepo based on a docker image that runs fedora on port 8080. Thus, from another container its address is `http://fcrepo:8080/`. Since the 'ports' section maps it to port 8984, you can reach it from your host system at `http://localhost:8984`. If you leave out the 'ports' section, the service would be inaccessible from outside docker.
