@@ -2,8 +2,8 @@
 The goal of Samvera Camp is to introduce new developers to the skills and tools they will need to successfully build Samvera-based digital repository solutions.  There’s a lot of ground to cover and you won’t walk away at the end of the training a complete expert, but we hope we’ll have provided you enough of a scaffolding to jump-start your own work and keep learning like the rest of us.  We hope that the topics covered at Samvera Camp provide enough breadcrumbs that you’ll have a good idea where to start looking once you get home and start digging into problems on your own!
 
 ## ADMINISTRIVIA
-  * Connect via: https://ucla.zoom.us/j/654499846
-  * Camp will be held 10:00am - 4:00pm Friday 1/25 & 2/1
+  * Connect via: https://bluejeans.com/414180160
+  * Camp will be held 10:00am - 4:00pm Friday 1/25, Friday 2/1, and Wednesday 2/6
   * Camp facilitators will be available for office hours between sessions - give us a holler on slack
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
 
