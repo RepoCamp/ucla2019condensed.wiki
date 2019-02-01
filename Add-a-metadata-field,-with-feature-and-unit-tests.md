@@ -18,10 +18,10 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ### Check out working branch
 
-`git checkout ci_setup`
+`git checkout rspec_setup`
 
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
-`git checkout ci_setup`
+`git checkout rspec_setup`
 
 ## Lesson
 
@@ -73,9 +73,10 @@ If you have changes in your current branch -- you can check on this via `git sta
     rails ci
     ```
     OR
-    Run your feature test by itself:
-    1. Start the test environment: `rake hydra:test_server`
-    1. Run just the test you want to focus on: `rspec spec/features/create_image_spec.rb`
+    Run your feature test all by itself:
+    ```bash
+    rspec spec/features/create_image_spec.rb
+    ```
 
 ### Add a metadata field
 
@@ -200,4 +201,3 @@ Add an additional metadata field to the form. Be sure to include feature and uni
   * What makes a good ticket?
   * How do metadata decisions get made?
   * How do you track them? See, *e.g.*, this [spreadsheet from the Metadata Interest Working Group](https://docs.google.com/spreadsheets/d/13Y8iEqT2daThb6qqeKSsmZFKbPeDHhWGxXzfJWUAFSQ/edit#gid=854977831)
-
