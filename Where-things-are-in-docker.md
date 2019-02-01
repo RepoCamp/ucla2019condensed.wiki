@@ -13,6 +13,7 @@ The most useful service addresses here are:
 
 | Service      | from host                     | from container                   |
 | ------------ | ----------------------------- | -------------------------------- |
+| hyrax        | http://localhost:3000         | http://web:3000/                 |
 | solr         | http://localhost:8983/solr/#/ | http://solr:8983/solr/hyrax      |
 | fedora       | http://localhost:8984/rest    | http://fcrepo:8080/rest          |
 | test solr    | http://localhost:8985/solr/#/ | http://solr_test:8983/solr/hyrax |
