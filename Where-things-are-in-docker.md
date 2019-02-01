@@ -11,7 +11,7 @@ creates a service called fcrepo based on a docker image that runs fedora on port
 
 The most useful service addresses here are:
 
-| Service      | from host                     | from container                   |
+| Service      | from host                     | from containers                  |
 | ------------ | ----------------------------- | -------------------------------- |
 | hyrax        | http://localhost:3000         | http://web:3000/                 |
 | solr         | http://localhost:8983/solr/#/ | http://solr:8983/solr/hyrax      |
