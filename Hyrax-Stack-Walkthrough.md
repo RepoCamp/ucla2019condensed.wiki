@@ -22,7 +22,7 @@ This guide assumes you are starting with a template-generated instance of Hyrax 
   ```bash
   # from the hyrax_demo directory
   docker-compose pull
-  docker-compose up
+  docker-compose up --build --force-recreate
   ```
     >This launches containers running Solr, Fedora, Redis, a database, and your web application server. You'll leave the containers running for the rest of this lesson. Logs from all of the containers will display in this window, so you can check back here if you want to see log output during any part of the lesson.  
 
