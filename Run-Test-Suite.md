@@ -8,7 +8,7 @@
 If you are completing the lessons in order during the workshop, your system should be all ready.  If you're completing this lesson on it's own, please complete the same [Lesson Setup](https://github.com/RepoCamp/berlin2018/wiki/Hyrax-Stack-Walkthrough#lesson-setup) as the previous lesson.
 
 Once you have your docker containers setup and running, make sure you have the necessary code checked out:  
-   ```bash```
+   ```bash
    git checkout rspec_setup
    ```
 
