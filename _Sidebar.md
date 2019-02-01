@@ -15,6 +15,6 @@ REFERENCE
 1. [Preparation & Logistics ](Preparation-and-Logistics)
 1. [Common Tasks](Common-Tasks)
 1. [Daily Standup](Daily-Standup)
-1. [Running in californica docker...](Running-in-californica-docker...)
+1. [Running in docker...](Running-in-docker...)
 1. [Building from Scratch](Building-from-Scratch)
 1. [Additional Resources](Additional-Resources)
