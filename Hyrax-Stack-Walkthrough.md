@@ -52,7 +52,7 @@ You rarely see this in the real world...
         *you should see a message like "No results found for your search"*
     * **Code:** in a new terminal window, `rails console`, then enter `Image.count`, then `Collection.count`
         *both should return 0*
-    * **Fedora:** go to [http://localhost:8080/fcrepo/rest/dev](http://localhost:8080/fcrepo/rest/dev)
+    * **Fedora:** go to [http://localhost:8984/rest/dev](http://localhost:8984/rest/dev)
         *check the number of children - what does it look like they are?*
     * **Solr:** go to [http://localhost:8983/solr/#/californica](http://localhost:8983/solr/#/californica)
         *note the document counts under "Statistics" - what shows up when you [search Solr](http://localhost:8983/solr/hydra-development/select?indent=on&q=*:*&wt=json)?*
@@ -80,7 +80,7 @@ You rarely see this in the real world...
         *you should see your new item listed in the results along with a facet list to the left*
     * **Code:** from the Rails console, check `Image.count`, then `Collection.count` again
         *you now have 1 work and no collections*
-    * **Fedora:** go to [http://localhost:8080/fcrepo/rest/dev](http://localhost:8080/fcrepo/rest/dev)
+    * **Fedora:** go to [http://localhost:8984/rest/dev](http://localhost:8984/rest/dev)
         *note the number of new children in this container - can you figure out what any of them are?*
     * **Solr:** go to [http://localhost:8983/solr/#/californica](http://localhost:8983/solr/#/californica)
         *check whether the document counts under "Statistics" has changed*
