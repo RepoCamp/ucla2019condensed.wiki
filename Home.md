@@ -8,19 +8,24 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
 
 ## Day One Morning - *FRIDAY 1/25*
-  * [Running in Californica docker](Running-in-californica-docker...) *MHB Note: investigating the potential to use californica docker...
-  * [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
-  * [Run Test Suite](Run-Test-Suite)
+  * [Running in Californica docker](Running-in-californica-docker...) 
 
 ## Day One Afternoon - *FRIDAY 1/25*
+  * More setup [Running in Californica docker](Running-in-californica-docker...) 
+  * Start [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
+
+## Day Two Morning *FRIDAY 2/1*
+  * Complete [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
+  * [Run Test Suite](Run-Test-Suite)
   * [Add a metadata field part 1](Add-a-metadata-field,-with-feature-and-unit-tests)
+## Day Two Afternoon *FRIDAY 2/1*
   * [Add metadata field part 2](Add-Metadata-to-Views,-Presenter,-and-Solr)
   * [Add metadata field part 3](Add-Metadata-to-search-results-and-facets)
 
-## Day Two Morning *FRIDAY 2/1*
+## Day Three Morning *WEDNESDAY 2/6*
   * Collection Spike
   * Importer workflow
 
-## Day Two Afternoon *FRIDAY 2/1*
+## Day Three Afternoon *WEDNESDAY 2/6*
   * PID & URI Spike
   * Q&A & Wrap Up
