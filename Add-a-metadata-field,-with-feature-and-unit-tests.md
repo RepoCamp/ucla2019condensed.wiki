@@ -81,9 +81,10 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ### Test Driven Development
 A key practice of [Test Driven Development](https://en.wikipedia.org/wiki/Test-driven_development) is to write test that describe (specify or spec) the desired behavior of our application before writing the code that implements those behaviors.  This has multiple benefits:  
-1. It requiring us to think about **what** the application needs to do **before** we dive into **how** to do it. 
+1. It requires us to think about **what** the application needs to do **before** we dive into **how** to do it. 
 1. It yields a set of automated tests that can be used to audit for unanticipated changes (regressions) in application behavior as we extend and enhance the application.  
-We're going to follow that model below by writing a test that describes what we want to happen first, and then writing the code makes the test pass - i.e. implements the feature.  
+
+We're going to follow this model below by writing a test that describes what we want to happen first, and then writing the code makes the test pass - i.e. implements the feature.  
 
 ### Add a metadata field
 
