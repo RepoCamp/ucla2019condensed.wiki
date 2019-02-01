@@ -18,3 +18,4 @@ REFERENCE
 1. [Running in docker...](Running-in-docker...)
 1. [Building from Scratch](Building-from-Scratch)
 1. [Additional Resources](Additional-Resources)
+1. [Where things are in docker](Where-things-are-in-docker)
