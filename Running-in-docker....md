@@ -12,9 +12,9 @@ https://github.com/RepoCamp/ucla2019 includes a docker-compose setup based on th
     git clone https://github.com/RepoCamp/ucla2019.git
     cd ucla2019
     docker-compose pull
+    docker-compose up --build --force-recreate
     docker-compose run web bundle install
     docker-compose run web bundle exec rake db:setup
-    docker-compose up
     ```
 1. Follow the building from scratch info here https://github.com/RepoCamp/ucla2019/wiki/Building-from-Scratch
 
