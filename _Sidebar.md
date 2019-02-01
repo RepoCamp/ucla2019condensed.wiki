@@ -2,7 +2,6 @@
 ====
 LESSONS
 ----
-1. [Running in californica docker...](Running-in-californica-docker...)
 1. [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
 1. [Run Test Suite](Run-Test-Suite)
 1. [New Metadata Field](Add-a-metadata-field,-with-feature-and-unit-tests)
@@ -16,5 +15,6 @@ REFERENCE
 1. [Preparation & Logistics ](Preparation-and-Logistics)
 1. [Common Tasks](Common-Tasks)
 1. [Daily Standup](Daily-Standup)
+1. [Running in californica docker...](Running-in-californica-docker...)
 1. [Building from Scratch](Building-from-Scratch)
 1. [Additional Resources](Additional-Resources)
