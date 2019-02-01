@@ -10,6 +10,8 @@ This guide assumes you are starting with a template-generated instance of Hyrax 
 
 ## Lesson Setup
 
+> *TIP:* If you system has more than 4GB of memory, increases the memory limit for containers in your docker preferences
+
 * Open a terminal window and clone this repository and check out the lesson:
   ```bash
    git clone https://github.com/RepoCamp/ucla2019.git hyrax_demo
@@ -29,7 +31,7 @@ This guide assumes you are starting with a template-generated instance of Hyrax 
   cd hyrax_demo
   docker-compose run web bash
   ```
-  This should give you a prompt something like `root@5b7d9b5c4b0d:/californica#`  
+  This should give you a prompt something like `root@5b7d9b5c4b0d:/hyrax_demo#`  
 
 * Update dependencies:  
   `bundle install`
@@ -41,7 +43,6 @@ This guide assumes you are starting with a template-generated instance of Hyrax 
   `rails hyrax:default_admin_set:create`
 
 * Check that your application is running by visiting [http://localhost:3000](http://localhost:3000)
-> *TIP:* If you get a can't connect error, your web server container may not have launched successfully due to a bundle error before you ran bundle install.  Try fixing this by opening a new terminal window and restarting the container using `docker restart hyrax_demo_web_1`.
 
 ## Steps
 
