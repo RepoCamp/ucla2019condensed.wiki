@@ -1,4 +1,4 @@
-This guide assumes you are starting with a template-generated instance of Hyrax.
+This guide assumes you are starting with a template-generated instance of Hyrax and running your application inside a set of docker containers.
 
 ## Goals:
 
@@ -10,28 +10,38 @@ This guide assumes you are starting with a template-generated instance of Hyrax.
 
 ## Lesson Setup
 
-* If you're running in a VM, connect to the virtual machine then change to the `/vagrant` directory   
-  `vagrant ssh`     
-  `cd /vagrant`
-* Clone this repository and check out the lesson:
+* Open a terminal window and clone this repository and check out the lesson:
+  ```bash
+   git clone https://github.com/RepoCamp/ucla2019.git hyrax_demo
+   cd hyrax_demo
+   git checkout walkthrough
   ```
-   git clone https://github.com/RepoCamp/berlin2018.git
-   cd berlin2018
-   git checkout ci_setup
+* Start the docker containers
+  ```bash
+  # from the hyrax_demo directory
+  docker-compose up
   ```
+    >This launches containers running Solr, Fedora, Redis, a database, and your web application server. You'll leave the containers running for the rest of this lesson. Logs from all of the containers will display in this window, so you can check back here if you want to see log output during any part of the lesson.  
+
+* Open *a new terminal window* and connect to the main samvera web application container  
+  ```bash
+  # in new terminal window
+  cd hyrax_demo
+  docker-compose run web bash
+  ```
+  This should give you a prompt something like `root@5b7d9b5c4b0d:/californica#`  
+
 * Update dependencies:  
   `bundle install`
+
 * Run migrations:  
   `rails db:migrate`
-* Start the development environment servers:  
-  `rails hydra:server`
-  >This launches development instances of Solr, Fedora, and your web application server. You'll leave the servers running in this terminal window for the rest of this lesson. You can check back here to see output from the Rails server.
-* Open a **new** terminal window -- yes, a **second** one! -- then login to the VM and change to the `berlin2018` directory  
-  `# in a new terminal window`  
-  `vagrant ssh`  
-  `cd /vagrant/berlin2018`  
+
 * Create the default Admin Set (an administrative collection -- every work instance deposited must belong to one and only one Admin Set):  
   `rails hyrax:default_admin_set:create`
+
+* Check that your application is running by visiting [http://localhost:3000](http://localhost:3000)
+> *TIP:* If you get a can't connect error, your web server container may not have launched successfully due to a bundle error before you ran bundle install.  Try fixing this by opening a new terminal window and restarting the container using `docker restart hyrax_demo_web_1`.
 
 ## Steps
 
