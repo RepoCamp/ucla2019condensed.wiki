@@ -55,3 +55,16 @@ Unless otherwise noted, these should be run inside your `web` container – e.g.
 - Run any outstanding / new database migrations
 
   1. Type `rails db:migrate` 
+
+- Reset your development repository to a completely empty state
+  ```bash
+  rails db:drop
+  rails db:migrate
+  rails console
+  # inside the rails console from the irb> prompt
+  require 'active_fedora/cleaner'
+  ActiveFedora::Cleaner.clean!
+  exit
+  # back at your bash # prompt 
+  rails hyrax:default_admin_set:create
+  ```
