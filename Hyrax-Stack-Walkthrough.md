@@ -54,7 +54,7 @@ You rarely see this in the real world...
         *both should return 0*
     * **Fedora:** go to [http://localhost:8984/rest/dev](http://localhost:8984/rest/dev)
         *check the number of children - what does it look like they are?*
-    * **Solr:** go to [http://localhost:8983/solr/#/californica](http://localhost:8983/solr/#/californica)
+    * **Solr:** go to [http://localhost:8983/solr/#/hyrax](http://localhost:8983/solr/#/hyrax)
         *note the document counts under "Statistics" - what shows up when you [search Solr](http://localhost:8983/solr/hydra-development/select?indent=on&q=*:*&wt=json)?*
 
 1. Set up a user and create a work using the **User Interface**
@@ -82,7 +82,7 @@ You rarely see this in the real world...
         *you now have 1 work and no collections*
     * **Fedora:** go to [http://localhost:8984/rest/dev](http://localhost:8984/rest/dev)
         *note the number of new children in this container - can you figure out what any of them are?*
-    * **Solr:** go to [http://localhost:8983/solr/#/californica](http://localhost:8983/solr/#/californica)
+    * **Solr:** go to [http://localhost:8983/solr/#/hyrax](http://localhost:8983/solr/#/hyrax)
         *check whether the document counts under "Statistics" has changed*
 
 1. Find a work by its identifier
@@ -91,7 +91,7 @@ You rarely see this in the real world...
     * **User Interface:** go to http://localhost:3000/concern/images/IDENTIFIER
     * **Code:** `i = Image.find(id)`
     * **Fedora:** First find the work using the Rails console, the get a link to it using `i.uri`
-    * **Solr:** go to [http://localhost:8983/solr/#/californica/query](http://localhost:8983/solr/#/californica/query) enter `id:your_work_id_here` in the `q` field and click the "Execute Query" button
+    * **Solr:** go to [http://localhost:8983/solr/#/hyrax/query](http://localhost:8983/solr/#/hyrax/query) enter `id:your_work_id_here` in the `q` field and click the "Execute Query" button
 
 ## Exercises
 1. Add an optional field using the **User Interface**
