@@ -65,6 +65,11 @@ RSpec.describe ModularImporter, :clean do
   end
 end
 ```
+Run this test and you should again see an error saying it can't find the expected class:
+```
+NameError:
+  uninitialized constant ModularImporter
+```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/importer_setup...simple_importer).
 
