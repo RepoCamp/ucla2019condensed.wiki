@@ -94,7 +94,19 @@ class SimpleImporter
   def import
   end
 end
+```
+Now run your test again (`rspec spec/importers/simple_importer_spec.rb`). The test will still fail, but for different reasons. Now it is able to find a class called `SimpleImporter`, but calling it does not produce the expected results. Writing our test first and making small changes to behavior, while running our test over and over to observe how it behaves is a good TDD habit that we're practicing here. 
 
+## 3. Make one test pass
+Let's focus only on the first test:
+```ruby
+  it "imports a csv" do
+    expect { SimpleImporter.new(three_line_example).import }.to change { Image.count }.by 3
+  end
+```
+Run just that test in isolation, by adding its line number to the end of your rspec command (note that your line number might be different if you have different spacing in your file):
+```
+rspec spec/importers/simple_importer_spec.rb:15
 ```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
