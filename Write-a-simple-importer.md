@@ -80,6 +80,23 @@ NameError:
   uninitialized constant SimpleImporter
 ```
 
+## 2. Make a SimpleImporter class
+Let's write just enough of our importer to make that error message change. Make a folder called `importers` in the `app` folder (`mkdir app/importers`), and within that make a file called `simple_importer.rb`. Paste this into it:
+
+```ruby
+class SimpleImporter
+
+  def initialize(file)
+    @file = file
+    @user = ::User.batch_user
+  end
+
+  def import
+  end
+end
+
+```
+
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
 
 ## For discussion:
