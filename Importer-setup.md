@@ -67,9 +67,9 @@ Make another file in `spec/fixtures/csv_files` called `modular_input.csv`. Paste
 #### 3. Populate the image files
 Copy the image files into the image folder:
 ```
-  wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/birds.png
-  wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/cat.png
-  wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/dog.png
+  wget https://github.com/RepoCamp/ucla2019/raw/importer_setup/spec/fixtures/images/birds.png
+  wget https://github.com/RepoCamp/ucla2019/raw/importer_setup/spec/fixtures/images/cat.png
+  wget https://github.com/RepoCamp/ucla2019/raw/importer_setup/spec/fixtures/images/dog.png
 ```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
