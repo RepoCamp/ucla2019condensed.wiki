@@ -173,7 +173,7 @@ Now invoke the rake task (`rake csv_import:simple_import`) and go to `localhost:
 1. What is `Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC`? Why use that instead of just saying "open"? What happens if you enter a different value?
 2. What happens if a future version of our CSV file has the headings in a different order?
 3. What happens if we want to attach more than one file per object?
-4. Did the tests start running more slowly when you got to step 4? Why? 
+4. What do you need to do if you want to add another of the core Hyrax metadata fields to the data?
 5. What is the actor stack? What are some of the things that it does?
 6. Can you identify the parts of an importer we talked about? Where is the:
   * top level kickoff? 
