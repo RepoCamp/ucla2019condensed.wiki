@@ -31,11 +31,13 @@ require 'rails_helper'
 require 'active_fedora/cleaner'
 
 RSpec.describe ModularImporter, :clean do
-  let(:modular_csv) { 'spec/fixtures/csv_import/modular_input.csv' }
+  let(:modular_csv) { 'spec/fixtures/csv_files/modular_input.csv' }
   let(:user) { ::User.batch_user }
 
   before do
     ENV['IMPORT_PATH'] = File.expand_path('../fixtures/images', File.dirname(__FILE__))
+    DatabaseCleaner.clean
+    ActiveFedora::Cleaner.clean!
   end
 
   it "imports a csv" do
