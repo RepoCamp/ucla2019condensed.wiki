@@ -120,7 +120,21 @@ class SimpleImporter
     end
   end
 end
+```
+Run your tests again, and most of them should pass. The only one that still fails is the file attachment.
 
+## 4. Attach the files
+Add this code after the metadata import part of `simple_importer.rb`:
+```ruby
+      # Attach the image file and run it through the actor stack
+      # Try entering Hyrax::CurationConcern.actor on a console to see all of the
+      # actors this object will run through.
+      image_binary = File.open("#{::Rails.root}/spec/fixtures/images/#{row[0]}")
+      uploaded_file = Hyrax::UploadedFile.create(user: @user, file: image_binary)
+      attributes_for_actor = { uploaded_files: [uploaded_file.id] }
+      env = Hyrax::Actors::Environment.new(image, ::Ability.new(@user), attributes_for_actor)
+      Hyrax::CurationConcern.actor.create(env)
+      image_binary.close
 ```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
@@ -128,3 +142,4 @@ end
 ## For discussion:
 1. What is `Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC`? Why use that instead of just saying "open"? 
 2. What happens if a future version of our CSV file has the headings in a different order?
+3. What happens if we want to attach more than one file per object?
