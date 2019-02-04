@@ -20,7 +20,7 @@ If you have changes in your current branch -- you can check on this via `git sta
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
 `git checkout importer_setup`
 
-## Write a test for the importer
+## 1. Write a test for the importer
 As you've come to expect by now, we're going to write a test for our simple importer first. Make a directory in the spec folder for our importer tests:
 ```
   mkdir spec/importers
@@ -74,7 +74,11 @@ RSpec.describe SimpleImporter do
 end
 
 ```
-
+Run your test: `rspec spec/importers/simple_importer_spec.rb`. You should see an error that says something like:
+```
+NameError:
+  uninitialized constant SimpleImporter
+```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
 
