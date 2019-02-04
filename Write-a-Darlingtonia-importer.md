@@ -22,7 +22,7 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ## 1. Write a test for the darlingtonia importer
 Since we want to achieve the same goals for our second importer, the test is going to look pretty familiar. 
-Make a file in the `spec/importers` folder called `darlingtonia_importer_spec.rb` and paste the following content into it:
+Make a file in the `spec/importers` folder called `modular_importer_spec.rb` and paste the following content into it:
 
 ```ruby
 # frozen_string_literal: true
@@ -39,22 +39,22 @@ RSpec.describe ModularImporter, :clean do
   end
 
   it "imports a csv" do
-    expect { ModularImporter.new(modular_csv).import }.to change { Work.count }.by 3
+    expect { ModularImporter.new(modular_csv).import }.to change { Image.count }.by 3
   end
 
   it "puts the title into the title field" do
     ModularImporter.new(modular_csv).import
-    expect(Work.where(title: 'A Cute Dog').count).to eq 1
+    expect(Image.where(title: 'A Cute Dog').count).to eq 1
   end
 
   it "puts the url into the source field" do
     ModularImporter.new(modular_csv).import
-    expect(Work.where(source: 'https://www.pexels.com/photo/animal-blur-canine-close-up-551628/').count).to eq 1
+    expect(Image.where(source: 'https://www.pexels.com/photo/animal-blur-canine-close-up-551628/').count).to eq 1
   end
 
   it "creates publicly visible objects" do
     ModularImporter.new(modular_csv).import
-    imported_work = Work.first
+    imported_work = Image.first
     expect(imported_work.visibility).to eq 'open'
   end
 
@@ -70,6 +70,61 @@ Run this test and you should again see an error saying it can't find the expecte
 NameError:
   uninitialized constant ModularImporter
 ```
+## 2. Make the ModularImporter class
+Make a file called `app/importers/modular_importer.rb` that contains just enough of an importer class that your test can run and give a meaningful error:
+  ```ruby
+    class ModularImporter
+      def initialize(csv_file)
+        @csv_file = csv_file
+        raise "Cannot find expected input file #{csv_file}" unless File.exist?(csv_file)
+      end
+
+      def import
+      end
+    end
+  ```
+1. Run your test:
+  ```
+  bundle exec rspec spec/importers/modular_importer_spec.rb
+  ```
+  It should fail with a message like
+  ```
+  expected `Work.count` to have changed by 3, but was changed by 0
+  ```
+
+So, at this point, your test is running, but the importer isn't yet creating any records.
+
+### 2. Get the test passing
+1. Add the darlingtonia gem to your `Gemfile` and run bundle update:
+  ```
+    gem 'darlingtonia'
+  ```
+2. Edit `app/importer/modular_importer.rb` so it looks like this:
+  ```ruby
+    require 'darlingtonia'
+
+    class ModularImporter
+      def initialize(csv_file)
+        @csv_file = csv_file
+        raise "Cannot find expected input file #{csv_file}" unless File.exist?(csv_file)
+      end
+
+      def import
+        file = File.open(@csv_file)
+        Darlingtonia::Importer.new(parser: Darlingtonia::CsvParser.new(file: file), record_importer: Darlingtonia::HyraxRecordImporter.new).import
+        file.close # Note that we must close any files we open.
+      end
+    end
+  ```
+3. Now your test should pass with output something like this:
+
+  ```
+  ModularImporter
+  Creating record: ["A Cute Dog"].Record created at: jw827b648Record created at: jw827b648Creating record: ["An Interesting Cat"].Record created at: 3n203z084Record created at: 3n203z084Creating record: ["A Flock of Birds"].Record created at: wm117n96bRecord created at: wm117n96b  imports a csv
+
+  Finished in 7.56 seconds (files took 9.06 seconds to load)
+  1 example, 0 failures
+  ```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/importer_setup...simple_importer).
 
