@@ -128,15 +128,35 @@ So, at this point, your test is running, but the importer isn't yet creating any
   1 example, 0 failures
   ```
 
+## 4. Write a rake task and run this importer in your development environment
+Make a file called `lib/tasks/darlingtonia_import.rake` and paste the following code into it:
+```ruby
+# frozen_string_literal: true
+namespace :csv_import do
+  desc "Load sample CSV"
+  task darlingtonia_import: :environment do
+    ENV['IMPORT_PATH']=Rails.root.join('spec', 'fixtures', 'images').to_s
+    Rake::Task["hyrax:default_admin_set:create"].invoke
+    Rake::Task["hyrax:default_collection_types:create"].invoke
+    Rake::Task["hyrax:workflow:load"].invoke
+    load_csv_sample
+  end
+
+  def load_csv_sample
+    csv_sample = Rails.root.join('spec', 'fixtures', 'csv_files', 'modular_input.csv')
+    ModularImporter.new(csv_sample).import
+  end
+end
+```
+Run the rake task (`rake csv_import:darlingtonia_import`) and visit `localhost:3000/catalog` to see the imported objects.
+
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/importer_setup...simple_importer).
 
 ## For discussion:
-1. What is `Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC`? Why use that instead of just saying "open"? What happens if you enter a different value?
-2. What happens if a future version of our CSV file has the headings in a different order?
-3. What happens if we want to attach more than one file per object?
-4. Did the tests start running more slowly when you got to step 4? Why? 
-5. What is the actor stack? What are some of the things that it does?
-6. Can you identify the parts of an importer we talked about? Where is the:
+1. How do you attach more then one file to an object in this importer?
+2. How do you specify where the files are on disk? 
+3. What happens if a future version of our CSV file has the headings in a different order?
+4. Can you identify the parts of an importer we talked about? Where is the:
   * top level kickoff? 
   * parser?
   * mapper?
