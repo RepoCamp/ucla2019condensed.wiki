@@ -72,7 +72,7 @@ Copy the image files into the image folder:
   wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/dog.png
 ```
 
-**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/add_to_views...search_results_and_facets).
+**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
 
 ## For discussion:
 1. Why create subdirectories in the fixtures folder? 
