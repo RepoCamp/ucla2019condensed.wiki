@@ -151,7 +151,6 @@ class SimpleImporter
       env = Hyrax::Actors::Environment.new(image, ::Ability.new(@user), attributes_for_actor)
       Hyrax::CurationConcern.actor.create(env)
       image_binary.close
-      puts "Created Image object #{image.id}"
     end
   end
 end
