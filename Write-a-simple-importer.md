@@ -165,3 +165,9 @@ Now run your tests again and they should all pass.
 3. What happens if we want to attach more than one file per object?
 4. Did the tests start running more slowly when you got to step 4? Why? 
 5. What is the actor stack? What are some of the things that it does?
+6. Can you identify the parts of an importer we talked about? Where is the:
+  * top level kickoff? 
+  * parser?
+  * mapper?
+  * record importer?
+  * logger?
