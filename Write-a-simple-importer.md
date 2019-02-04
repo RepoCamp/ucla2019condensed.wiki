@@ -151,11 +151,26 @@ class SimpleImporter
       env = Hyrax::Actors::Environment.new(image, ::Ability.new(@user), attributes_for_actor)
       Hyrax::CurationConcern.actor.create(env)
       image_binary.close
+      puts "Created Image object #{image.id}"
     end
   end
 end
 ```
 Now run your tests again and they should all pass.
+
+## 5. Make a rake task and run your importer in development mode
+Now that we have an importer, let's actually make it run in our development environment. Make a rake task so we can invoke it easily. Make a file called `lib/tasks/simple_import.rake` and paste this content into it:
+```ruby
+CSV_FILE = "#{::Rails.root}/spec/fixtures/csv_files/three_line_example.csv"
+
+namespace :csv_import do
+  desc 'Import the three line sample CSV'
+  task :simple_import => [:environment] do |_task|
+    SimpleImporter.new(CSV_FILE).import
+  end
+end
+```
+Now invoke the rake task (`rake csv_import:simple_import`) and go to `localhost:3000` to see the objects that were created.
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
 
