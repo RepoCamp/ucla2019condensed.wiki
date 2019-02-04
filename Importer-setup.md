@@ -46,10 +46,24 @@ In the case of this example, we will be writing a CSV importer. Our expected inp
 #### 2. Populate the CSV folder
 Make a file in `spec/fixtures/csv_files` called `three_line_example.csv`. Paste this content into it:
 ```
-  dog.jpg,"A Cute Dog",https://www.pexels.com/photo/animal-blur-canine-close-up-551628/
-  cat.jpg,"An Interesting Cat",https://www.pexels.com/photo/person-holding-white-cat-1383397/
-  birds.jpg,"A Flock of Birds",https://www.pexels.com/photo/animal-avian-beak-birds-203088/
+  dog.png,"A Cute Dog",https://www.pexels.com/photo/animal-blur-canine-close-up-551628/
+  cat.png,"An Interesting Cat",https://www.pexels.com/photo/person-holding-white-cat-1383397/
+  birds.png,"A Flock of Birds",https://www.pexels.com/photo/animal-avian-beak-birds-203088/
 ```
+
+Make another file in `spec/fixtures/csv_files` called `one_line_example.csv`. Paste this content into it:
+```
+  dog.png,"A Cute Dog",https://www.pexels.com/photo/animal-blur-canine-close-up-551628/
+```
+
+#### 3. Populate the image files
+Copy the image files into the image folder:
+```
+  wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/birds.png
+  wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/cat.png
+  wget https://github.com/RepoCamp/ucla/raw/importer_setup/spec/fixtures/images/dog.png
+```
+
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/add_to_views...search_results_and_facets).
 
 ## For discussion:
