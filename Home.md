@@ -26,9 +26,9 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * Collection Spike
   * Importer workflow
     * [Parts of an Importer](https://docs.google.com/presentation/d/1dt6BLb7OxkNOS1rUOAakhXzUUasv3CWNPwcxmA4TeL0/edit?usp=sharing)
-    * Importer setup
-    * Write a simple importer
-    * Write a modular importer
+    * [Importer setup]
+    * [Write a simple importer]
+    * [Write a modular importer]
 
 ## Day Three Afternoon *WEDNESDAY 2/6*
   * PID & URI Spike
