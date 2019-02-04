@@ -126,6 +126,5 @@ end
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
 
 ## For discussion:
-1. Why create subdirectories in the fixtures folder? 
-2. What other data can you imagine adding to the fixtures folder over time?
-3. What makes a good fixture object?
+1. What is `Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC`? Why use that instead of just saying "open"? 
+2. What happens if a future version of our CSV file has the headings in a different order?
