@@ -96,10 +96,10 @@ Make a file called `app/importers/modular_importer.rb` that contains just enough
 
 So, at this point, your test is running, but the importer isn't yet creating any records.
 
-### 2. Get the test passing
+## 3. Get the test passing
 1. Add the darlingtonia gem to your `Gemfile` and run bundle update:
   ```
-    gem 'darlingtonia'
+  gem 'darlingtonia', '~> 2.0'
   ```
 2. Edit `app/importer/modular_importer.rb` so it looks like this:
   ```ruby
