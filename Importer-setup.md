@@ -1,0 +1,41 @@
+## Importer setup goals Goals:
+
+  * Be prepared to test whether an import is working
+    * [Adding fixture data](#adding-fixture-data)
+
+## Setup
+
+### (OPTIONAL) Save your current changes
+
+If you have changes in your current branch -- you can check on this via `git status` -- you'll want to save those before starting this lesson (which uses a separate branch):
+
+ * `git checkout -b your_branch_name`
+ * `git add .`
+ * `git commit -m 'checkpoint before beginning search results and facets'`
+
+### Check out working branch
+
+`git checkout search_results_and_facets`
+
+> NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
+`git checkout search_results_and_facets`
+
+## Preparing test fixtures
+
+One of the first and most important tasks in writing an importer is to get a representative sample of the data that will be imported. This sample can be used to inform conversations about importer requirements, and ideally it will also become *fixture data* or *test fixtures* for the automated test suite. 
+
+>    A test fixture is a fixed state of a set of objects used as a baseline for running tests. The purpose of a 
+>    test fixture is to ensure that there is a well known and fixed environment in which tests are run so that 
+>    results are repeatable. Examples of fixtures:
+
+>    * Preparation of input data and setup/creation of fake or mock objects
+>    * Loading a database with a specific, known set of data
+>    * Copying a specific known set of files creating a test fixture will create a set of objects initialized to certain states.
+
+>   -- Pat Hawkes, [junit4: Test Fixtures](https://github.com/junit-team/junit4/wiki/test-fixtures)
+
+In the case of this example, we will be writing a CSV importer. Our expected input is a file containing comma separated values, which match a subset of default Hyrax fields. We will also need binary file attachments. In this example, we'll use image files.
+
+#### Create a folder for fixture data
+
+**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/add_to_views...search_results_and_facets).
