@@ -35,8 +35,8 @@ require 'rails_helper'
 require 'active_fedora/cleaner'
 
 RSpec.describe SimpleImporter do
-  let(:one_line_example)       { 'spec/fixtures/one_line_example.csv' }
-  let(:three_line_example)     { 'spec/fixtures/three_line_example.csv' }
+  let(:one_line_example)       { 'spec/fixtures/csv_files/one_line_example.csv' }
+  let(:three_line_example)     { 'spec/fixtures/csv_files/three_line_example.csv' }
 
   before do
     DatabaseCleaner.clean
@@ -97,16 +97,30 @@ end
 ```
 Now run your test again (`rspec spec/importers/simple_importer_spec.rb`). The test will still fail, but for different reasons. Now it is able to find a class called `SimpleImporter`, but calling it does not produce the expected results. Writing our test first and making small changes to behavior, while running our test over and over to observe how it behaves is a good TDD habit that we're practicing here. 
 
-## 3. Make one test pass
-Let's focus only on the first test:
+## 3. Process the CSV and make an object with metadata
+Ideally we would make just one test pass at at time, but I am compressing this exercise because we are short on time. Replace your `simple_importer.rb` file with this one:
 ```ruby
-  it "imports a csv" do
-    expect { SimpleImporter.new(three_line_example).import }.to change { Image.count }.by 3
+require 'csv'
+
+class SimpleImporter
+
+  def initialize(file)
+    @file = file
+    @user = ::User.batch_user
   end
-```
-Run just that test in isolation, by adding its line number to the end of your rspec command (note that your line number might be different if you have different spacing in your file):
-```
-rspec spec/importers/simple_importer_spec.rb:15
+
+  def import
+    CSV.foreach(@file) do |row|
+      image = Image.new
+      image.depositor = @user.email
+      image.title << row[1]
+      image.source << row[2]
+      image.visibility = Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC
+      image.save
+    end
+  end
+end
+
 ```
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
