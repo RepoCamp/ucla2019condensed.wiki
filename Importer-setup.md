@@ -32,10 +32,27 @@ One of the first and most important tasks in writing an importer is to get a rep
 >    * Loading a database with a specific, known set of data
 >    * Copying a specific known set of files creating a test fixture will create a set of objects initialized to certain states.
 
->   -- Pat Hawkes, [junit4: Test Fixtures](https://github.com/junit-team/junit4/wiki/test-fixtures)
+>   -- Pat Hawks, [junit4: Test Fixtures](https://github.com/junit-team/junit4/wiki/test-fixtures)
 
 In the case of this example, we will be writing a CSV importer. Our expected input is a file containing comma separated values, which match a subset of default Hyrax fields. We will also need binary file attachments. In this example, we'll use image files.
 
-#### Create a folder for fixture data
+#### 1. Create a folder for fixture data
+```
+  mkdir spec/fixtures
+  mkdir spec/fixtures/images
+  mkdir spec/fixtures/csv_files
+```
 
+#### 2. Populate the CSV folder
+Make a file in `spec/fixtures/csv_files` called `three_line_example.csv`. Paste this content into it:
+```
+  dog.jpg,"A Cute Dog",https://www.pexels.com/photo/animal-blur-canine-close-up-551628/
+  cat.jpg,"An Interesting Cat",https://www.pexels.com/photo/person-holding-white-cat-1383397/
+  birds.jpg,"A Flock of Birds",https://www.pexels.com/photo/animal-avian-beak-birds-203088/
+```
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/add_to_views...search_results_and_facets).
+
+## For discussion:
+1. Why create subdirectories in the fixtures folder? 
+2. What other data can you imagine adding to the fixtures folder over time?
+3. What makes a good fixture object?
