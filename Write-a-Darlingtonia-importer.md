@@ -156,7 +156,8 @@ Run the rake task (`rake csv_import:darlingtonia_import`) and visit `localhost:3
 1. How do you attach more then one file to an object in this importer?
 2. How do you specify where the files are on disk? 
 3. What happens if a future version of our CSV file has the headings in a different order?
-4. Can you identify the parts of an importer we talked about? Where is the:
+4. What do you need to do if you want to add another of the core Hyrax metadata fields to the data?
+5. Can you identify the parts of an importer we talked about? Where is the:
   * top level kickoff? 
   * parser?
   * mapper?
