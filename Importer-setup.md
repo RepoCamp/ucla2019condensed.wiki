@@ -56,6 +56,14 @@ Make another file in `spec/fixtures/csv_files` called `one_line_example.csv`. Pa
   dog.png,"A Cute Dog",https://www.pexels.com/photo/animal-blur-canine-close-up-551628/
 ```
 
+Make another file in `spec/fixtures/csv_files` called `modular_input.csv`. Paste this content into it:
+```
+  title,source,visibility,files
+  "A Cute Dog",https://www.pexels.com/photo/animal-blur-canine-close-up-551628/,open,dog.png
+  "An Interesting Cat",https://www.pexels.com/photo/person-holding-white-cat-1383397/,open,cat.png|~|birds.png
+  "A Flock of Birds",https://www.pexels.com/photo/animal-avian-beak-birds-203088/,open,birds.png
+```
+
 #### 3. Populate the image files
 Copy the image files into the image folder:
 ```
