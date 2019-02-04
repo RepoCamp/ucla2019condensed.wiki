@@ -1,1 +1,84 @@
-blah blah blah
+## Simple Importer Goals:
+
+  * Write a very simple CSV importer 
+  * Be able to point to the parts of the importer 
+
+## Setup
+
+### (OPTIONAL) Save your current changes
+
+If you have changes in your current branch -- you can check on this via `git status` -- you'll want to save those before starting this lesson (which uses a separate branch):
+
+ * `git checkout -b your_branch_name`
+ * `git add .`
+ * `git commit -m 'checkpoint before beginning simple importer'`
+
+### Check out working branch
+
+`git checkout importer_setup`
+
+> NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
+`git checkout importer_setup`
+
+## Write a test for the importer
+As you've come to expect by now, we're going to write a test for our simple importer first. Make a directory in the spec folder for our importer tests:
+```
+  mkdir spec/importers
+```
+
+Now, make a file in that folder called `simple_importer_spec.rb` and paste the following content into it:
+
+```ruby
+# frozen_string_literal: true
+
+require 'rails_helper'
+require 'active_fedora/cleaner'
+
+RSpec.describe SimpleImporter do
+  let(:one_line_example)       { 'spec/fixtures/one_line_example.csv' }
+  let(:three_line_example)     { 'spec/fixtures/three_line_example.csv' }
+
+  before do
+    DatabaseCleaner.clean
+    ActiveFedora::Cleaner.clean!
+  end
+
+  it "imports a csv" do
+    expect { SimpleImporter.new(three_line_example).import }.to change { Image.count }.by 3
+  end
+
+  it "puts the title into the title field" do
+    SimpleImporter.new(one_line_example).import
+    imported_image = Image.first
+    expect(imported_image.title.first).to eq 'A Cute Dog'
+  end
+
+  it "puts the url into the source field" do
+    SimpleImporter.new(one_line_example).import
+    imported_image = Image.first
+    expect(imported_image.source.first).to eq 'https://www.pexels.com/photo/animal-blur-canine-close-up-551628/'
+  end
+
+  it "creates publicly visible objects" do
+    SimpleImporter.new(one_line_example).import
+    imported_image = Image.first
+    expect(imported_image.visibility).to eq 'open'
+  end
+
+  it "attaches a file" do
+    SimpleImporter.new(one_line_example).import
+    imported_image = Image.first
+    expect(imported_image.members.first).to be_instance_of(FileSet)
+    expect(imported_image.members.first.title.first).to eq 'dog.jpg'
+  end
+end
+
+```
+
+
+**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/search_results_and_facets...importer_setup).
+
+## For discussion:
+1. Why create subdirectories in the fixtures folder? 
+2. What other data can you imagine adding to the fixtures folder over time?
+3. What makes a good fixture object?
