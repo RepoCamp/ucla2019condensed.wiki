@@ -91,7 +91,7 @@ Make a file called `app/importers/modular_importer.rb` that contains just enough
   ```
   It should fail with a message like
   ```
-  expected `Work.count` to have changed by 3, but was changed by 0
+  expected `Image.count` to have changed by 3, but was changed by 0
   ```
 
 So, at this point, your test is running, but the importer isn't yet creating any records.
