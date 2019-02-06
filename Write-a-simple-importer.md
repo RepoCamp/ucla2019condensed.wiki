@@ -165,7 +165,7 @@ namespace :csv_import do
   end
 end
 ```
-Now invoke the rake task (`rake csv_import:simple_import`) and go to `localhost:3000/catalog` to see the objects that were created.
+Now invoke the rake task (`rake csv_import:simple_import`) and go to http://localhost:3000/catalog to see the objects that were created.
 
 **Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/importer_setup...simple_importer).
 
