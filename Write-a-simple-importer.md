@@ -94,7 +94,7 @@ end
 Now run your test again (`rspec spec/importers/simple_importer_spec.rb`). The test will still fail, but for different reasons. Now it is able to find a class called `SimpleImporter`, but calling it does not produce the expected results. Writing our test first and making small changes to behavior, while running our test over and over to observe how it behaves is a good TDD habit that we're practicing here. 
 
 ## 3. Process the CSV and make an object with metadata
-Ideally we would make just one test pass at at time, but I am compressing this exercise because we are short on time. Replace your `simple_importer.rb` file with this one:
+Ideally we would make just one test pass at at time; to save time in this lesson, we're showing the completed code to pass four of our five tests. Replace your `simple_importer.rb` file with this one:
 ```ruby
 require 'csv'
 
