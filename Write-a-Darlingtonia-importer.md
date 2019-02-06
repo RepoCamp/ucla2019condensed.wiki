@@ -150,7 +150,7 @@ end
 ```
 Run the rake task (`rake csv_import:darlingtonia_import`) and visit `localhost:3000/catalog` to see the imported objects.
 
-**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/compare/importer_setup...simple_importer).
+**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ucla2019/commit/66a914be84f0f806adac8db884061b40376bf690).
 
 ## For discussion:
 1. How do you attach more then one file to an object in this importer?
